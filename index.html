@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Borhan Side - Shoes & Sportswear">
+  <title>Borhan Side | Shoes & Sportswear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-bar">
+      <a class="brand" href="#home">
+        <img src="assets/logo.png" alt="Borhan Side logo">
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About Me</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wood-bg" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="kicker">BORHAN SIDE</span>
+          <h1>Shoes & Sportswear<br><!--<span>Built for everyday style.</span>--></h1>
+          <p>Explore sportswear, athletic shoes, casual shoes, formal shoes, shorts and socks in a clean modern collection.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#shop">Shop Now</a>
+            <a class="btn btn-light" href="#contact">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-logo-card">
+          <img src="assets/logo.png" alt="Borhan Side logo">
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">CATEGORIES</span>
+          <h2>Browse by product type</h2>
+          <p>Choose a category to display only the products you want.</p>
+        </div>
+        <div class="category-buttons" id="categoryButtons"></div>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="container">
+        <div class="shop-topbar">
+          <div class="section-title left">
+            <span class="kicker">SHOP</span>
+            <h2>Our Products</h2>
+          </div>
+          <div class="shop-controls">
+            <input id="searchInput" type="search" placeholder="Search products...">
+            <select id="sortSelect">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div id="productShelves"></div>
+      </div>
+    </section>
+
+    <section class="section about wood-bg" id="about">
+      <div class="about-overlay"></div>
+      <div class="container about-card">
+        <span class="kicker">ABOUT ME</span>
+        <h2>Welcome to Borhan Side.</h2>
+        <p>Welcom welcomeeeeeeeeeeeeee</p>
+        <p> ta3o l3na emart el baykat near sweets said</p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="kicker">CONTACT</span>
+          <h2>Ask about a product</h2>
+          <p>Replace the demo information below with your real WhatsApp, Instagram and email before publishing.</p>
+          <div class="contact-links">
+            <a href="https://wa.me/70424718" target="_blank" rel="noopener">WhatsApp: +961 70424718</a>
+            <!--<a href="mailto:your@email.com">Email: your@email.com</a> -->
+            <a href="https://instagram.com/borhanside" target="_blank" rel="noopener">Instagram: @borhanside</a>
+          </div>
+        </div>
+<!--
+        <form class="contact-form" id="contactForm">
+          <label>Name
+            <input type="text" name="name" required placeholder="Your name">
+          </label>
+          <label>Email
+            <input type="email" name="email" required placeholder="Your email">
+          </label>
+          <label>Message
+            <textarea name="message" rows="5" required placeholder="Which product are you interested in?"></textarea>
+          </label>
+          <button class="btn btn-dark" type="submit">Send Message</button>
+          <small>This form opens the visitor's email application. No backend is required.</small>
+        </form>
+  -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo"><img src="assets/logo.png" alt="Borhan Side"></div>
+      <div>
+        <strong>Borhan Side</strong>
+        <p>Shoes & Sportswear</p>
+      </div>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <div class="container copyright">© <span id="year"></span> Borhan Side. All rights reserved.</div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
