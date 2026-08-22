@@ -196,8 +196,8 @@ button, input, select, textarea { font: inherit; }
 
 .product-shelf {
   margin: 0 0 46px;
-  background: #eeeeee;
-  border: 1px solid #bdbdbd;
+  background: #dfdfdf;
+  border: 1px solid #9f9595;
   border-radius: 16px;
   padding: 24px;
   box-shadow: var(--shadow);
@@ -340,12 +340,111 @@ button, input, select, textarea { font: inherit; }
   .shop-controls input { width: 100%; }
 }
 @media (max-width: 560px) {
-  .container { width: min(100% - 24px, 1180px); }
-  .hero-content { padding: 68px 0; }
-  .hero-actions .btn { width: 100%; }
-  .product-grid { grid-template-columns: 1fr; }
-  .product-shelf { padding: 16px; }
-  .about-card { padding: 28px 22px; }
-  .footer-inner { grid-template-columns: 1fr; }
-  .brand { width: 210px; }
+
+  .container {
+    width: calc(100% - 14px);
+  }
+
+  .hero-content {
+    padding: 55px 0;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  /* 2 PRODUCTS PER ROW */
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .product-shelf {
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  /* smaller product picture */
+  .product-image-wrap {
+    aspect-ratio: 1 / 1;
+  }
+
+  .product-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* smaller card */
+  .product-card {
+    border-radius: 8px;
+  }
+
+  .product-body {
+    padding: 9px;
+  }
+
+  .product-category {
+    font-size: .58rem;
+    letter-spacing: .04em;
+  }
+
+  .product-title {
+    font-size: .85rem;
+    line-height: 1.25;
+    margin: 4px 0;
+  }
+
+  .product-description {
+    font-size: .68rem;
+    line-height: 1.35;
+    min-height: 35px;
+    margin-bottom: 8px;
+  }
+
+  .product-footer {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+
+  .product-price {
+    font-size: .85rem;
+  }
+
+  .product-btn {
+    font-size: .63rem;
+    padding: 5px 7px;
+  }
+
+  .product-badge {
+    top: 6px;
+    left: 6px;
+    font-size: .6rem;
+    padding: 4px 6px;
+  }
+
+  .shelf-header {
+    margin-bottom: 10px;
+    padding-bottom: 9px;
+  }
+
+  .shelf-header h3 {
+    font-size: 1.05rem;
+  }
+
+  .shelf-count {
+    font-size: .7rem;
+  }
+
+  .about-card {
+    padding: 28px 22px;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .brand {
+    width: 210px;
+  }
 }
