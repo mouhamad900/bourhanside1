@@ -115,5 +115,15 @@ window.BORHAN_PRODUCTS = [
     badge: ""
   },
 
+  {
+    id: 5,
+    name: "air force",
+    category: "casual-shoes",
+    price: 30,
+    image: "assets/products/ttt.jpeg",
+    description: "yumyyy",
+    badge: "Best Seller"
+  },
+
   
 ];
