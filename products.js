@@ -22,7 +22,7 @@ window.BORHAN_PRODUCTS = [
     id: 1,
     name: "Black Sports Hoodie",
     category: "sportswear",
-    price: 999,
+    price: 9,
     image: "assets/products/sprot.jpeg"
   },
 
@@ -30,14 +30,14 @@ window.BORHAN_PRODUCTS = [
     id: 1,
     name: "brown shoes",
     category: "athletic-shoes",
-    price: 10000,
+    price: 50,
     image: "assets/products/ee.jpg"
   },
   {
      id: 2,
     name: "Black Sports Hoodie",
     category: "athletic-shoes",
-    price: 10000,
+    price: 50,
     image: "assets/products/e.jpg"
   },
   {
