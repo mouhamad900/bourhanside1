@@ -1,6 +1,5 @@
 /*
-  BORHAN SIDE PRODUCTS
-  --------------------
+  BORHAN SIDE PRODUCTs
   To add a new product:
   1) Put the image inside: assets/products/
   2) Copy one product object below.
